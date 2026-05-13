@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "WebFetch(domain:github.com)",
+      "Bash(python -c \"import ast, pathlib; src=pathlib.Path\\('Orbital_Intercept_app.py'\\).read_text\\(encoding='utf-8'\\); ast.parse\\(src\\); print\\('Syntax OK'\\)\")",
+      "Bash(python -c \"import ast, pathlib; src=pathlib.Path\\('Orbital_Intercept_app.py'\\).read_text\\(encoding='utf-8'\\); ast.parse\\(src\\); print\\('Syntax OK — lines:', src.count\\(chr\\(10\\)\\)\\)\")",
+      "Bash(python -c \"import sys; print\\(sys.version\\)\")"
+    ]
+  }
+}
